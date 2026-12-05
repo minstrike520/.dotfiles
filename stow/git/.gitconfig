@@ -33,4 +33,5 @@
 	helper = !/usr/bin/glab auth git-credential
 [credential "https://gitea.i.blade520.com"]
 	helper = 
-	helper = !tea login helper
+	useHttpPath = true
+	helper = !GITEA_CLI_CONFIG_DIR='/Users/blade520/Library/Application Support/gitea-cli' /opt/homebrew/bin/gt auth git-credential --host https://gitea.i.blade520.com
